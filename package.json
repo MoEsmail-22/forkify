@@ -1,0 +1,24 @@
+{
+  "name": "forkify",
+  "version": "1.0.0",
+  "description": "Recipy app",
+  "license": "ISC",
+  "author": "Mohamed Esmail",
+  "type": "commonjs",
+  "default": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist --no-optimize"
+  },
+  "dependencies": {
+    "core-js": "^3.48.0",
+    "fractional": "^1.0.0",
+    "fracty": "^1.0.12",
+    "parcel": "^2.16.4",
+    "regenerator-runtime": "^0.14.1",
+    "sass": "^1.97.3"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4"
+  }
+}
